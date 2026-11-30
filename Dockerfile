@@ -1,4 +1,4 @@
-FROM alpine:3.23 AS opa
+FROM alpine:3.24 AS opa
 ARG TARGETARCH
 ARG OPA_VERSION=1.21.1
 RUN apk add --no-cache curl && \
